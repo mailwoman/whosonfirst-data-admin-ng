@@ -9,7 +9,21 @@
     "geom:bbox":"9.66407,11.55965,9.66407,11.55965",
     "geom:latitude":11.55965,
     "geom:longitude":9.66407,
+    "gn:admin1_code":"39",
+    "gn:admin2_code":"18018",
+    "gn:asciiname":"Chakwama",
+    "gn:country_code":"NG",
+    "gn:dem":415,
+    "gn:elevation":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12129605,
+    "gn:latitude":11.55965,
+    "gn:longitude":9.66407,
+    "gn:modification_date":"2020-03-05",
+    "gn:name":"Chakwama",
     "gn:population":200000,
+    "gn:timezone":"Africa/Lagos",
     "iso:country":"NG",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 1108563161 (Buji), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12129605: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12129605"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895093067,
-    "wof:lastmodified":1795747432,
+    "wof:lastmodified":1795932982,
     "wof:name":"Chakwama",
     "wof:parent_id":1108563161,
     "wof:placetype":"locality",
