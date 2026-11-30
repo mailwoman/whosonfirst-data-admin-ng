@@ -28,6 +28,12 @@
     "lbl:bbox":"8.60012,11.87618,8.64012,11.91618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266002470573: \"00cf427c-a54b-4318-b478-b947c1d25a34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2318333
+        "gn:id":2318333,
+        "ovtr:id":"00cf427c-a54b-4318-b478-b947c1d25a34"
     },
     "wof:country":"NG",
     "wof:geomhash":"8abdcb61073d1e227e523573c0ddb408",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326579833,
-    "wof:lastmodified":1566649723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yankatsare",
     "wof:parent_id":1108563223,
     "wof:placetype":"locality",

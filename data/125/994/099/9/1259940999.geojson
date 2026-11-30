@@ -28,6 +28,12 @@
     "lbl:bbox":"8.22112,11.82315,8.26112,11.86315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144077994836: \"4987107e-9083-4131-9485-2461bdd3bc29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2330637
+        "gn:id":2330637,
+        "ovtr:id":"4987107e-9083-4131-9485-2461bdd3bc29"
     },
     "wof:country":"NG",
     "wof:geomhash":"4b2da81ea67721f337718a16b7277620",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259940999,
-    "wof:lastmodified":1566655749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Massanawa",
     "wof:parent_id":1108563737,
     "wof:placetype":"locality",

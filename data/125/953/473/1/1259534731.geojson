@@ -28,6 +28,12 @@
     "lbl:bbox":"3.99026,12.293,4.03026,12.333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478620896947: \"bc62024f-8ff2-4525-b800-716301bedd0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2329650
+        "gn:id":2329650,
+        "ovtr:id":"bc62024f-8ff2-4525-b800-716301bedd0d"
     },
     "wof:country":"NG",
     "wof:geomhash":"f0010c13b12990fcc88e1a81802c4e86",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259534731,
-    "wof:lastmodified":1566655451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mutabari",
     "wof:parent_id":1108563763,
     "wof:placetype":"locality",

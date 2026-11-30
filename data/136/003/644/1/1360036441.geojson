@@ -28,6 +28,12 @@
     "lbl:bbox":"12.14969,10.46533,12.18969,10.50533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286752483067: \"3a5494b3-5a9c-483d-b174-5c3bf5cb5474\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2333725
+        "gn:id":2333725,
+        "ovtr:id":"3a5494b3-5a9c-483d-b174-5c3bf5cb5474"
     },
     "wof:country":"NG",
     "wof:geomhash":"b62c7569a4a4808021ebf0df92a5e1ef",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360036441,
-    "wof:lastmodified":1566654215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuburdugu",
     "wof:parent_id":1108563483,
     "wof:placetype":"locality",

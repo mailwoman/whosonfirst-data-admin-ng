@@ -27,6 +27,12 @@
     "lbl:bbox":"7.2308,6.54712,7.2708,6.58712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950669222437: \"55aa6242-8704-440b-96f0-9c3534658e2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9189429
+        "gn:id":9189429,
+        "ovtr:id":"55aa6242-8704-440b-96f0-9c3534658e2f"
     },
     "wof:country":"NG",
     "wof:geomhash":"c79d20fe8dc50d1b4b767665a7dc176e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343691305,
-    "wof:lastmodified":1566650578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amofea-Agu",
     "wof:parent_id":1108564433,
     "wof:placetype":"locality",

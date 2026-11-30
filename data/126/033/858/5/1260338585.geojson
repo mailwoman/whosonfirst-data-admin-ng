@@ -28,6 +28,12 @@
     "lbl:bbox":"8.69371,12.0964,8.73371,12.1364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390877714627: \"5e5b163f-dc3e-4584-bbdc-aa4f43ccaa5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2592427
+        "gn:id":2592427,
+        "ovtr:id":"5e5b163f-dc3e-4584-bbdc-aa4f43ccaa5e"
     },
     "wof:country":"NG",
     "wof:geomhash":"28263630e43bf12e8aefb164913bbff8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260338585,
-    "wof:lastmodified":1566653413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iyatanci",
     "wof:parent_id":1108563419,
     "wof:placetype":"locality",

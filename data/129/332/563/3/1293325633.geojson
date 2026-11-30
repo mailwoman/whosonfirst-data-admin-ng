@@ -28,6 +28,12 @@
     "lbl:bbox":"9.33764,12.42427,9.37764,12.46427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754180830371: \"da3cf2b0-c5b5-47e7-926c-b23c0afbce90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2345175
+        "gn:id":2345175,
+        "ovtr:id":"da3cf2b0-c5b5-47e7-926c-b23c0afbce90"
     },
     "wof:country":"NG",
     "wof:geomhash":"bb492f4a2dac512864962cde605262b0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293325633,
-    "wof:lastmodified":1566651296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dan-Zomo",
     "wof:parent_id":1108564379,
     "wof:placetype":"locality",

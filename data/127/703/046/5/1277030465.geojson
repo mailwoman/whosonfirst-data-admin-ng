@@ -28,6 +28,12 @@
     "lbl:bbox":"8.20583,9.56416,8.24583,9.60416",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623813999816: \"8841cadc-ded6-49ba-8c43-f9d9d069f4ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11003347
+        "gn:id":11003347,
+        "ovtr:id":"8841cadc-ded6-49ba-8c43-f9d9d069f4ac"
     },
     "wof:country":"NG",
     "wof:geomhash":"55d38f957a72d0a0594e6a9ee41a2289",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277030465,
-    "wof:lastmodified":1566651890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ungwan Rimi",
     "wof:parent_id":1108564555,
     "wof:placetype":"locality",

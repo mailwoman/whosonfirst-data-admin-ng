@@ -26,6 +26,12 @@
     "lbl:bbox":"7.66197,11.49867,7.70197,11.53867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427094862645: \"67dfe2b0-218f-46ee-9def-397d947d3757\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2324062
+        "gn:id":2324062,
+        "ovtr:id":"67dfe2b0-218f-46ee-9def-397d947d3757"
     },
     "wof:country":"NG",
     "wof:geomhash":"173ea355b8cda5d2d946d2f82d289229",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343826023,
-    "wof:lastmodified":1566650462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabon Layi Baja",
     "wof:parent_id":1108563745,
     "wof:placetype":"locality",

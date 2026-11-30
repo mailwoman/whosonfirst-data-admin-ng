@@ -28,6 +28,12 @@
     "lbl:bbox":"7.99783,12.16314,8.03783,12.20314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765154670684: \"dc20003f-f4b5-4e78-b885-a68bfa49f869\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2344371
+        "gn:id":2344371,
+        "ovtr:id":"dc20003f-f4b5-4e78-b885-a68bfa49f869"
     },
     "wof:country":"NG",
     "wof:geomhash":"b6f595c6d3428750e87b6deb8a25ac38",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293635973,
-    "wof:lastmodified":1566650967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dumbulum",
     "wof:parent_id":1108564423,
     "wof:placetype":"locality",

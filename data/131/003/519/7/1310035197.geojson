@@ -28,6 +28,12 @@
     "lbl:bbox":"8.38077,12.7282,8.42077,12.7682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957900042577: \"773ca663-ad43-41f7-b689-4074be5eb8ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2317567
+        "gn:id":2317567,
+        "ovtr:id":"773ca663-ad43-41f7-b689-4074be5eb8ae"
     },
     "wof:country":"NG",
     "wof:geomhash":"272fdd24b58c3c9375d22afd4233fb7c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310035197,
-    "wof:lastmodified":1566653917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zungunba",
     "wof:parent_id":1108564535,
     "wof:placetype":"locality",

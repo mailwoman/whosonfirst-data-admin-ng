@@ -17,6 +17,16 @@
     "lbl:longitude":5.653619,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=421189725 name=Kazaure language=hau privateuse=variant: \"Kazaure is a town and emirate in Jigawa State about 600 km north of Benin City.\"",
+            "property":"name:hau_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421189725 name=Kazaure language=ibo privateuse=variant: \"Kazaure is a town and emirate in Jigawa State about 600 km north of Benin City.\"",
+            "property":"name:ibo_x_variant"
+        }
+    ],
     "mps:latitude":6.319291,
     "mps:longitude":5.631674,
     "mz:hierarchy_label":1,
@@ -107,9 +117,6 @@
     "name:hau_x_preferred":[
         "Benin City"
     ],
-    "name:hau_x_variant":[
-        "Kazaure"
-    ],
     "name:heb_x_preferred":[
         "\u05d1\u05e0\u05d9\u05df \u05e1\u05d9\u05d8\u05d9"
     ],
@@ -127,9 +134,6 @@
     ],
     "name:ibo_x_preferred":[
         "Benin City"
-    ],
-    "name:ibo_x_variant":[
-        "Kazaure"
     ],
     "name:ind_x_preferred":[
         "Kota Benin"
@@ -350,7 +354,7 @@
         }
     ],
     "wof:id":421189725,
-    "wof:lastmodified":1690848382,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Benin City",
     "wof:parent_id":1108563609,

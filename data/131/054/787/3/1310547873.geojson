@@ -28,6 +28,12 @@
     "lbl:bbox":"8.71616,11.98508,8.75616,12.02508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316452610194: \"158b95f8-b5fc-49fc-b9b6-422857fbd98d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2592442
+        "gn:id":2592442,
+        "ovtr:id":"158b95f8-b5fc-49fc-b9b6-422857fbd98d"
     },
     "wof:country":"NG",
     "wof:geomhash":"838fca857e7e8d86173bb362563e08eb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310547873,
-    "wof:lastmodified":1566653724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sherifawa",
     "wof:parent_id":1108563419,
     "wof:placetype":"locality",

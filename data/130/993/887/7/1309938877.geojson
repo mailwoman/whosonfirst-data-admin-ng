@@ -27,6 +27,12 @@
     "lbl:bbox":"6.9527,4.78836,6.9927,4.82836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520663568892: \"318a56f4-6633-4b8a-b2d2-359eaa0d8a65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2591144
+        "gn:id":2591144,
+        "ovtr:id":"318a56f4-6633-4b8a-b2d2-359eaa0d8a65"
     },
     "wof:country":"NG",
     "wof:geomhash":"dd9aad7add3becd131a197ecd49f3cc1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309938877,
-    "wof:lastmodified":1566654341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mgbuosimiri",
     "wof:parent_id":1108564071,
     "wof:placetype":"locality",

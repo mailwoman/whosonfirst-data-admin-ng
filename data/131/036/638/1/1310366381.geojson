@@ -28,6 +28,12 @@
     "lbl:bbox":"8.41566,11.78131,8.45566,11.82131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612205093570: \"42994cd0-c353-42a4-a7eb-7f85541c78a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2324353
+        "gn:id":2324353,
+        "ovtr:id":"42994cd0-c353-42a4-a7eb-7f85541c78a0"
     },
     "wof:country":"NG",
     "wof:geomhash":"9510a7c781b2169ac3eca9c9df46d6a9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310366381,
-    "wof:lastmodified":1566653758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruga Duka",
     "wof:parent_id":1108563859,
     "wof:placetype":"locality",

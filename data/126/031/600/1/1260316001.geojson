@@ -27,6 +27,12 @@
     "lbl:bbox":"5.33189,7.5982,5.37189,7.6382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581141078540: \"34e93584-5ff3-4ff4-8721-ab5c08bc5593\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6833107
+        "gn:id":6833107,
+        "ovtr:id":"34e93584-5ff3-4ff4-8721-ab5c08bc5593"
     },
     "wof:country":"NG",
     "wof:geomhash":"b0acf6ea95092ed640acdde12a16daee",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260316001,
-    "wof:lastmodified":1566653286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ago-Orokunja",
     "wof:parent_id":1108562919,
     "wof:placetype":"locality",

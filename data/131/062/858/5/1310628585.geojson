@@ -26,6 +26,12 @@
     "lbl:bbox":"6.62199,5.70848,6.66199,5.74848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800526503052: \"ffef2d51-a611-453c-94f6-b2f76ee419f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7100497
+        "gn:id":7100497,
+        "ovtr:id":"ffef2d51-a611-453c-94f6-b2f76ee419f9"
     },
     "wof:country":"NG",
     "wof:geomhash":"9c2f96adaec4058154e8cdf04f300715",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310628585,
-    "wof:lastmodified":1566653703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogu-Ikpele",
     "wof:parent_id":1108564109,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"6.02197,5.06976,6.06197,5.10976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659862052620: \"c95e9b5d-04e8-4096-943a-494389ceb7ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7101159
+        "gn:id":7101159,
+        "ovtr:id":"c95e9b5d-04e8-4096-943a-494389ceb7ba"
     },
     "wof:country":"NG",
     "wof:geomhash":"71c9a4b4119538f5c62c4ab52c0dea97",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1210045039,
-    "wof:lastmodified":1566652915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angalabri",
     "wof:parent_id":1108564323,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"8.62617,10.43327,8.66617,10.47327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570806757502: \"63267281-197c-416d-9b5b-7ae09845fbfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2324188
+        "gn:id":2324188,
+        "ovtr:id":"63267281-197c-416d-9b5b-7ae09845fbfd"
     },
     "wof:country":"NG",
     "wof:geomhash":"f55d72db2a485945bcc7bb4d7a807d0e",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1243610215,
-    "wof:lastmodified":1566654947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabon Birni",
     "wof:parent_id":1108563901,
     "wof:placetype":"locality",

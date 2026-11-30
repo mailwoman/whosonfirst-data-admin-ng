@@ -28,6 +28,12 @@
     "lbl:bbox":"4.39412,12.23417,4.43412,12.27417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831731385358: \"ddb0ad58-9b94-4dd4-a5eb-f40e6dc102e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2345190
+        "gn:id":2345190,
+        "ovtr:id":"ddb0ad58-9b94-4dd4-a5eb-f40e6dc102e3"
     },
     "wof:country":"NG",
     "wof:geomhash":"2cba11dc7e519f45cbaea998c677e27e",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209049063,
-    "wof:lastmodified":1566652635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danwarai",
     "wof:parent_id":85632735,
     "wof:placetype":"locality",

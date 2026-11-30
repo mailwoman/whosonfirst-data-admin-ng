@@ -28,6 +28,12 @@
     "lbl:bbox":"12.22794,10.46896,12.26794,10.50896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962398761104: \"b30e0ce0-6eb6-4f94-87fa-affd01947c5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2324122
+        "gn:id":2324122,
+        "ovtr:id":"b30e0ce0-6eb6-4f94-87fa-affd01947c5d"
     },
     "wof:country":"NG",
     "wof:geomhash":"89b7318cdf7d8fdfd3033043ae3308f6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259730955,
-    "wof:lastmodified":1566655820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabongari",
     "wof:parent_id":1108563483,
     "wof:placetype":"locality",

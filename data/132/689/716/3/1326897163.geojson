@@ -28,6 +28,12 @@
     "lbl:bbox":"12.96846,10.69226,13.00846,10.73226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709818301512: \"6b2b1af4-dfce-4422-b486-816cb2ac98b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2341631
+        "gn:id":2341631,
+        "ovtr:id":"6b2b1af4-dfce-4422-b486-816cb2ac98b2"
     },
     "wof:country":"NG",
     "wof:geomhash":"08d8b77d3bc9ed44a5eead57e2cccf18",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326897163,
-    "wof:lastmodified":1566649609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gatamarua Bula-Gaji",
     "wof:parent_id":1108563189,
     "wof:placetype":"locality",

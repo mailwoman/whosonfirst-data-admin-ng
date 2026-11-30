@@ -28,6 +28,12 @@
     "lbl:bbox":"11.59667,10.2029,11.63667,10.2429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111114085656: \"888e7663-1ac2-46f2-936f-63a3759952bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2336436
+        "gn:id":2336436,
+        "ovtr:id":"888e7663-1ac2-46f2-936f-63a3759952bf"
     },
     "wof:country":"NG",
     "wof:geomhash":"76da7ebc1f8d3037a0a35c8e27279ee7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344024589,
-    "wof:lastmodified":1566650725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaragwol",
     "wof:parent_id":1108563105,
     "wof:placetype":"locality",

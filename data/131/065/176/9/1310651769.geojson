@@ -28,6 +28,12 @@
     "lbl:bbox":"12.38092,10.53834,12.42092,10.57834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940643432452: \"87b71eab-5869-4249-a483-27fe0fa6b99e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2341975
+        "gn:id":2341975,
+        "ovtr:id":"87b71eab-5869-4249-a483-27fe0fa6b99e"
     },
     "wof:country":"NG",
     "wof:geomhash":"8e79cd366f105215f5d1e1fc03b15eb8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310651769,
-    "wof:lastmodified":1566653696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganshaffa",
     "wof:parent_id":1108563483,
     "wof:placetype":"locality",

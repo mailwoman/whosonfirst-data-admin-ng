@@ -26,6 +26,12 @@
     "lbl:bbox":"8.35511,11.28039,8.39511,11.32039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629358106391: \"70d5a8c5-2a71-4d72-bcce-999b9846ab5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2342686
+        "gn:id":2342686,
+        "ovtr:id":"70d5a8c5-2a71-4d72-bcce-999b9846ab5c"
     },
     "wof:country":"NG",
     "wof:geomhash":"9bab584dedad9e7006089b34e5f4e03c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309680573,
-    "wof:lastmodified":1566654325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Faskar Ma'aji",
     "wof:parent_id":1108564427,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"4.51655,12.10517,4.55655,12.14517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931269001573: \"0f2033b7-1cf1-4230-a930-b74c794deb0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2347052
+        "gn:id":2347052,
+        "ovtr:id":"0f2033b7-1cf1-4230-a930-b74c794deb0c"
     },
     "wof:country":"NG",
     "wof:geomhash":"f338ca2bf5375131b6a1aaea0df7d3bb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276594995,
-    "wof:lastmodified":1566651763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Birnin Mala",
     "wof:parent_id":1108563719,
     "wof:placetype":"locality",

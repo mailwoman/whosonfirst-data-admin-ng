@@ -28,6 +28,12 @@
     "lbl:bbox":"12.05143,10.06989,12.09143,10.10989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799110374668: \"89afbcd7-b8a1-428f-8799-9e1a45507615\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2324750
+        "gn:id":2324750,
+        "ovtr:id":"89afbcd7-b8a1-428f-8799-9e1a45507615"
     },
     "wof:country":"NG",
     "wof:geomhash":"55142969985be5ae70218e90a37b3f82",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293239791,
-    "wof:lastmodified":1566651100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Proguala",
     "wof:parent_id":1108564349,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"11.76284,10.77478,11.80284,10.81478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233110864606: \"df665c71-7780-4a75-ae3a-7eae2869a4c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2340152
+        "gn:id":2340152,
+        "ovtr:id":"df665c71-7780-4a75-ae3a-7eae2869a4c3"
     },
     "wof:country":"NG",
     "wof:geomhash":"d39d0a6090aaa5cb07aed28b38fc96b6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310352711,
-    "wof:lastmodified":1566653950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulabinda",
     "wof:parent_id":1108563135,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":7.01156,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556705708581: \"019fec75-69a1-4263-b6e7-6a3ec46890ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":8.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2343270,
+        "ovtr:id":"019fec75-69a1-4263-b6e7-6a3ec46890ad",
         "qs_pg:id":139728
     },
     "wof:country":"NG",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1125869295,
-    "wof:lastmodified":1566654493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Enugu-Ukwu",
     "wof:parent_id":1108564039,
     "wof:placetype":"locality",

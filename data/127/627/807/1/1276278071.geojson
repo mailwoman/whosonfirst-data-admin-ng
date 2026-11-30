@@ -28,6 +28,12 @@
     "lbl:bbox":"12.43313,10.57703,12.47313,10.61703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912693745034: \"b728efc1-d8a4-4219-8516-3221753a03fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2347022
+        "gn:id":2347022,
+        "ovtr:id":"b728efc1-d8a4-4219-8516-3221753a03fc"
     },
     "wof:country":"NG",
     "wof:geomhash":"c117b363b837e24f6f18ae58b50a3445",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276278071,
-    "wof:lastmodified":1566651668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bishiki",
     "wof:parent_id":1108563483,
     "wof:placetype":"locality",

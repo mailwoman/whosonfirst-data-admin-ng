@@ -28,6 +28,12 @@
     "lbl:bbox":"9.65963,12.14842,9.69963,12.18842",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734369004474: \"1ed69002-be39-46fa-be3f-7f086a17a370\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2318371
+        "gn:id":2318371,
+        "ovtr:id":"1ed69002-be39-46fa-be3f-7f086a17a370"
     },
     "wof:country":"NG",
     "wof:geomhash":"f66fd1a9fa1e281e14b10808a60376a9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293033947,
-    "wof:lastmodified":1566651261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yan Duna",
     "wof:parent_id":1108563971,
     "wof:placetype":"locality",

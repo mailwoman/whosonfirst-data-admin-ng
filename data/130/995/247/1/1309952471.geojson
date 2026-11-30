@@ -28,6 +28,12 @@
     "lbl:bbox":"8.33628,11.75312,8.37628,11.79312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397955743805: \"592b6dc0-290d-477c-b1a7-be1369369c9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2333747
+        "gn:id":2333747,
+        "ovtr:id":"592b6dc0-290d-477c-b1a7-be1369369c9e"
     },
     "wof:country":"NG",
     "wof:geomhash":"ab9bc7518f7b5f633677aae5f6eeb93b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309952471,
-    "wof:lastmodified":1566654332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kubarachi",
     "wof:parent_id":1108563911,
     "wof:placetype":"locality",

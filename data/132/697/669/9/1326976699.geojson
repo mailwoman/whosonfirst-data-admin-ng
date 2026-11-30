@@ -28,6 +28,12 @@
     "lbl:bbox":"7.94939,11.87128,7.98939,11.91128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238228057696: \"c675a2b1-1391-4494-80f0-1629a1ecd210\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2345484
+        "gn:id":2345484,
+        "ovtr:id":"c675a2b1-1391-4494-80f0-1629a1ecd210"
     },
     "wof:country":"NG",
     "wof:geomhash":"fd5494ed78285a6e13bce7e938eb7e82",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326976699,
-    "wof:lastmodified":1566649973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daminawa",
     "wof:parent_id":1108563469,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"8.76796,6.75965,8.80796,6.79965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186469776927: \"ab319bd3-1800-4d5a-bd32-22b6ae3e7d10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2344065
+        "gn:id":2344065,
+        "ovtr:id":"ab319bd3-1800-4d5a-bd32-22b6ae3e7d10"
     },
     "wof:country":"NG",
     "wof:geomhash":"087cb627728a31342908aba02542c555",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209270817,
-    "wof:lastmodified":1566652771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Echimoga",
     "wof:parent_id":85632735,
     "wof:placetype":"locality",

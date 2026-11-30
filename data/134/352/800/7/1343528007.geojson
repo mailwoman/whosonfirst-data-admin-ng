@@ -28,6 +28,12 @@
     "lbl:bbox":"13.55243,12.8413,13.59243,12.8813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066729622807: \"4c7fb6f0-9987-4ef2-b038-8b510b5ddf38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8723118
+        "gn:id":8723118,
+        "ovtr:id":"4c7fb6f0-9987-4ef2-b038-8b510b5ddf38"
     },
     "wof:country":"NG",
     "wof:geomhash":"4bcee460d3494cc6d7f3ed547afb458e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343528007,
-    "wof:lastmodified":1566650276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kullomari",
     "wof:parent_id":1108563853,
     "wof:placetype":"locality",

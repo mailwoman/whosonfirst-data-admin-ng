@@ -9,11 +9,28 @@
     "geom:bbox":"3.197717,6.478371,3.436433,6.696656",
     "geom:latitude":6.581258,
     "geom:longitude":3.306914,
+    "gn:population":313196,
     "iso:country":"NG",
-    "lbl:latitude":6.585859,
-    "lbl:longitude":3.309174,
+    "lbl:latitude":6.59651,
+    "lbl:longitude":3.34205,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2338313: \"geonameid=2338313 name=Ikeja feature=P.PPLA country=NG admin1=05 latitude=6.59651 longitude=3.34205 population=313196\"",
+            "property":"lbl:latitude",
+            "url":"https://www.geonames.org/2338313"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr (id=421181827): \"421181827 | Ikeja | county | NG | parent_id 85675343 | 6.598345,3.354602 | wd:id Q1024647\"",
+            "property":"wof:parent_id"
+        },
+        {
+            "citation":"GeoNames row 2338313: \"geonameid=2338313 name=Ikeja feature=P.PPLA country=NG admin1=05 latitude=6.59651 longitude=3.34205 population=313196\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/2338313"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -138,12 +155,13 @@
     "src:geom_alt":[
         "quattroshapes"
     ],
-    "src:lbl_centroid":"mapshaper",
+    "src:lbl_centroid":"geonames",
+    "src:population":"geonames",
     "wof:belongsto":[
-        102191573,
         85632735,
         85675343,
-        1108562995
+        102191573,
+        421181827
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -163,16 +181,18 @@
         {
             "continent_id":102191573,
             "country_id":85632735,
-            "county_id":1108562995,
+            "county_id":421181827,
             "locality_id":421195263,
             "region_id":85675343
         }
     ],
     "wof:id":421195263,
-    "wof:lastmodified":1690848367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ikeja",
-    "wof:parent_id":1108562995,
+    "wof:parent_id":421181827,
     "wof:placetype":"locality",
+    "wof:population":313196,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-ng",
     "wof:superseded_by":[],
     "wof:supersedes":[],

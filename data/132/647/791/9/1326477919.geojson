@@ -28,6 +28,12 @@
     "lbl:bbox":"11.94253,10.16304,11.98253,10.20304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961198540050: \"2a549016-c1f6-4007-8dac-11fe05209d0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2332385
+        "gn:id":2332385,
+        "ovtr:id":"2a549016-c1f6-4007-8dac-11fe05209d0e"
     },
     "wof:country":"NG",
     "wof:geomhash":"a4e98ec2f2f555c4ffc36674d4b0bdf9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326477919,
-    "wof:lastmodified":1566649868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lakundum",
     "wof:parent_id":1108564349,
     "wof:placetype":"locality",

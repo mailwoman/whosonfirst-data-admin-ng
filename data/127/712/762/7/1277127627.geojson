@@ -28,6 +28,12 @@
     "lbl:bbox":"13.99667,11.48,14.03667,11.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744396041929: \"b98e40e9-4d08-47b7-87b2-91a4221c2761\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2346914
+        "gn:id":2346914,
+        "ovtr:id":"b98e40e9-4d08-47b7-87b2-91a4221c2761"
     },
     "wof:country":"NG",
     "wof:geomhash":"d2262b28a3fb3fe11cb136dd78a2ea90",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277127627,
-    "wof:lastmodified":1566651861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogumari",
     "wof:parent_id":1108563085,
     "wof:placetype":"locality",

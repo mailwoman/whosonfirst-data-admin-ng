@@ -28,6 +28,12 @@
     "lbl:bbox":"13.75455,12.08616,13.79455,12.12616",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391779178753: \"043f86a9-4732-4022-a323-0801b2419bf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2330140
+        "gn:id":2330140,
+        "ovtr:id":"043f86a9-4732-4022-a323-0801b2419bf5"
     },
     "wof:country":"NG",
     "wof:geomhash":"c78892f0c2c4fd793f6c87c93ba8f965",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276728799,
-    "wof:lastmodified":1566651579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mijigine",
     "wof:parent_id":1108563913,
     "wof:placetype":"locality",

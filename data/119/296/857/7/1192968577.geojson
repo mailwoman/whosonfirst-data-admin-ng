@@ -28,6 +28,12 @@
     "lbl:bbox":"8.3909,11.69201,8.4309,11.73201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017954068246: \"b0388918-cb53-4a7d-893a-de095cafb94f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7066554
+        "gn:id":7066554,
+        "ovtr:id":"b0388918-cb53-4a7d-893a-de095cafb94f"
     },
     "wof:country":"NG",
     "wof:geomhash":"59710f700bb4a9282eb6e2542a6743c0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1192968577,
-    "wof:lastmodified":1566653069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dan Maura",
     "wof:parent_id":1108563397,
     "wof:placetype":"locality",

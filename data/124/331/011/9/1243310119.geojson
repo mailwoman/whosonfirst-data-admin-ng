@@ -28,6 +28,12 @@
     "lbl:bbox":"8.52021,11.4775,8.56021,11.5175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332994765179: \"c952f2b7-215a-473c-ada5-459a5cb181db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7066572
+        "gn:id":7066572,
+        "ovtr:id":"c952f2b7-215a-473c-ada5-459a5cb181db"
     },
     "wof:country":"NG",
     "wof:geomhash":"10ace042a81a7d2a38d9ce53ef68c5a7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243310119,
-    "wof:lastmodified":1566654538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Takalafia",
     "wof:parent_id":1108564293,
     "wof:placetype":"locality",

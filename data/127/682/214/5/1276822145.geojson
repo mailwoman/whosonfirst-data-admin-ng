@@ -27,6 +27,12 @@
     "lbl:bbox":"13.21719,10.35001,13.25719,10.39001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273684989598: \"c7c45b94-e604-4836-8ed7-bd98a92e6632\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6760418
+        "gn:id":6760418,
+        "ovtr:id":"c7c45b94-e604-4836-8ed7-bd98a92e6632"
     },
     "wof:country":"NG",
     "wof:geomhash":"89e558e21f645596d8268cb997710c5e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276822145,
-    "wof:lastmodified":1566651941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dugulduma",
     "wof:parent_id":1108563997,
     "wof:placetype":"locality",

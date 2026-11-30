@@ -28,6 +28,12 @@
     "lbl:bbox":"7.89951,11.71045,7.93951,11.75045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197414012447: \"86eee965-c6ec-4bd4-8d30-f6ab2878d78b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7019151
+        "gn:id":7019151,
+        "ovtr:id":"86eee965-c6ec-4bd4-8d30-f6ab2878d78b"
     },
     "wof:country":"NG",
     "wof:geomhash":"31b47b45d94db212f28d72e56eacfac6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344117793,
-    "wof:lastmodified":1566650685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dan Gayaki",
     "wof:parent_id":1108563781,
     "wof:placetype":"locality",

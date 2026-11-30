@@ -28,6 +28,12 @@
     "lbl:bbox":"7.54445,12.09339,7.58445,12.13339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059386407225: \"dc79a522-c17c-4cdb-81f1-49ff8cba4546\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2345360
+        "gn:id":2345360,
+        "ovtr:id":"dc79a522-c17c-4cdb-81f1-49ff8cba4546"
     },
     "wof:country":"NG",
     "wof:geomhash":"12bd534b3380b869cae7234c09a79c57",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193094573,
-    "wof:lastmodified":1566652960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dan Gani",
     "wof:parent_id":1108564001,
     "wof:placetype":"locality",

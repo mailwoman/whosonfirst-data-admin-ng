@@ -28,6 +28,12 @@
     "lbl:bbox":"12.19747,10.57865,12.23747,10.61865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274988149971: \"8c9d65d4-5f3d-45c5-825d-b2cf556fd8d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2318425
+        "gn:id":2318425,
+        "ovtr:id":"8c9d65d4-5f3d-45c5-825d-b2cf556fd8d8"
     },
     "wof:country":"NG",
     "wof:geomhash":"1fc0416358c6b6bc6b9bd5bfba73bf53",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309872337,
-    "wof:lastmodified":1566654378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yalwa Bariki",
     "wof:parent_id":1108563135,
     "wof:placetype":"locality",

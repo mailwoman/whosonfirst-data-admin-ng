@@ -11,6 +11,12 @@
     "iso:country":"NG",
     "lbl:latitude":5.838348,
     "lbl:longitude":6.15642,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276518242978: \"458c38c3-ee2a-4a11-9a97-67433e4e0a6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":5.838348,
     "mps:longitude":6.15642,
     "mz:hierarchy_label":1,
@@ -28,6 +34,9 @@
         1108564457
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "ovtr:id":"458c38c3-ee2a-4a11-9a97-67433e4e0a6e"
+    },
     "wof:country":"NG",
     "wof:geomhash":"9b25d9de75c1e5014f3c1951ce0c8f9f",
     "wof:hierarchy":[
@@ -40,7 +49,7 @@
         }
     ],
     "wof:id":1796635835,
-    "wof:lastmodified":1669184416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obiariku",
     "wof:parent_id":1108564457,
     "wof:placetype":"locality",

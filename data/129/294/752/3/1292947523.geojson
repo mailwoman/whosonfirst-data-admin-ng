@@ -28,6 +28,12 @@
     "lbl:bbox":"8.71605,12.38982,8.75605,12.42982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917172464482: \"95d14b6e-3f6c-4cbc-8594-2a4e34c28a5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2324248
+        "gn:id":2324248,
+        "ovtr:id":"95d14b6e-3f6c-4cbc-8594-2a4e34c28a5b"
     },
     "wof:country":"NG",
     "wof:geomhash":"821a23e248b99f04493ba471c36dfa69",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1292947523,
-    "wof:lastmodified":1566651000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruwantsa",
     "wof:parent_id":1108563199,
     "wof:placetype":"locality",

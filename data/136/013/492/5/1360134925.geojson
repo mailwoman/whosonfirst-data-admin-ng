@@ -28,6 +28,12 @@
     "lbl:bbox":"8.49979,11.91117,8.53979,11.95117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233542911386: \"9cc83a47-04d8-4cd3-98de-56b47f66df81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2339945
+        "gn:id":2339945,
+        "ovtr:id":"9cc83a47-04d8-4cd3-98de-56b47f66df81"
     },
     "wof:country":"NG",
     "wof:geomhash":"729bed655e3756b5df6c901223279994",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360134925,
-    "wof:lastmodified":1566654083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurun Gawa",
     "wof:parent_id":1108563855,
     "wof:placetype":"locality",

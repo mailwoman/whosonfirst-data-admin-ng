@@ -26,6 +26,12 @@
     "lbl:bbox":"8.22446,12.55377,8.26446,12.59377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515545813334: \"8059a709-ab86-4402-8352-1bd3d9ccd598\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2330618
+        "gn:id":2330618,
+        "ovtr:id":"8059a709-ab86-4402-8352-1bd3d9ccd598"
     },
     "wof:country":"NG",
     "wof:geomhash":"a306cc7f0d0e8a0fa3c209da9ae0e498",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193233805,
-    "wof:lastmodified":1566653012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matanfada",
     "wof:parent_id":1108563857,
     "wof:placetype":"locality",

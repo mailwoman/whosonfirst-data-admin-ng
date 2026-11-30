@@ -27,6 +27,12 @@
     "lbl:bbox":"2.83,6.39667,2.87,6.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455359639464: \"462b51f1-1f85-40c9-bc68-05bc0d8fe1a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2341953
+        "gn:id":2341953,
+        "ovtr:id":"462b51f1-1f85-40c9-bc68-05bc0d8fe1a3"
     },
     "wof:country":"NG",
     "wof:geomhash":"d681333c906001fc406c5c0b96af531e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293205015,
-    "wof:lastmodified":1566651416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganyingbo",
     "wof:parent_id":421183285,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"8.64168,11.87506,8.68168,11.91506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650578902115: \"4ab6d410-88b0-498e-86ef-b0b18dc8e903\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2318281
+        "gn:id":2318281,
+        "ovtr:id":"4ab6d410-88b0-498e-86ef-b0b18dc8e903"
     },
     "wof:country":"NG",
     "wof:geomhash":"8d77eb6d4d917a16d9757f0c3c14a7ba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277024115,
-    "wof:lastmodified":1566651883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yar Gaya",
     "wof:parent_id":1108564493,
     "wof:placetype":"locality",

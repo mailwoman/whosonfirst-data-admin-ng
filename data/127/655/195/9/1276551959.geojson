@@ -28,6 +28,12 @@
     "lbl:longitude":2.968046,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700763037972: \"3c9c2b79-8b26-4745-a385-ab2ca1e4da26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2351190
+        "gn:id":2351190,
+        "ovtr:id":"3c9c2b79-8b26-4745-a385-ab2ca1e4da26"
     },
     "wof:country":"NG",
     "wof:geom_alt":[
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276551959,
-    "wof:lastmodified":1669184591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akarakumo",
     "wof:parent_id":421183285,
     "wof:placetype":"locality",

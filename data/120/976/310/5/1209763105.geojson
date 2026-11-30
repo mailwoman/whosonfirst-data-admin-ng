@@ -28,6 +28,12 @@
     "lbl:bbox":"12.14136,10.41449,12.18136,10.45449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639423085336: \"e16d8a45-97ec-4f8c-aa09-4d9044f91275\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2325114
+        "gn:id":2325114,
+        "ovtr:id":"e16d8a45-97ec-4f8c-aa09-4d9044f91275"
     },
     "wof:country":"NG",
     "wof:geomhash":"8fe85fe3193d46545bd67c57a378c0e6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209763105,
-    "wof:lastmodified":1566652523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paklama",
     "wof:parent_id":1108563483,
     "wof:placetype":"locality",

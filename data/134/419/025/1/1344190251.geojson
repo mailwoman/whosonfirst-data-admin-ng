@@ -28,6 +28,12 @@
     "lbl:bbox":"4.78,12.46333,4.82,12.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750614980551: \"59c5cf74-4c78-4edf-b63f-6be3ce117147\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2329489
+        "gn:id":2329489,
+        "ovtr:id":"59c5cf74-4c78-4edf-b63f-6be3ce117147"
     },
     "wof:country":"NG",
     "wof:geomhash":"7ecb0416a5881f8a391727fbbea72bd9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344190251,
-    "wof:lastmodified":1566650642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Namangoma",
     "wof:parent_id":1108563465,
     "wof:placetype":"locality",

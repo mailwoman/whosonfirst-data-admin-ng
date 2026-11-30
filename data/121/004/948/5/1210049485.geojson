@@ -27,6 +27,12 @@
     "lbl:bbox":"6.1814,7.5804,6.2214,7.6204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008838285437: \"14e60b15-2014-4984-8c18-2e1eb838b379\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6834200
+        "gn:id":6834200,
+        "ovtr:id":"14e60b15-2014-4984-8c18-2e1eb838b379"
     },
     "wof:country":"NG",
     "wof:geomhash":"4d8b012ce83019831b19da47a0a1d006",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1210049485,
-    "wof:lastmodified":1566652924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogaminana",
     "wof:parent_id":1108562917,
     "wof:placetype":"locality",

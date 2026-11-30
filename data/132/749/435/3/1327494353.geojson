@@ -28,6 +28,12 @@
     "lbl:bbox":"8.19041,11.94601,8.23041,11.98601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234304341823: \"4b89a4ad-9847-4717-adac-8aefef146aab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2346279
+        "gn:id":2346279,
+        "ovtr:id":"4b89a4ad-9847-4717-adac-8aefef146aab"
     },
     "wof:country":"NG",
     "wof:geomhash":"0b7f5a7b28e54902de02bd4a3d12ddf6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327494353,
-    "wof:lastmodified":1566649755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Butubutu",
     "wof:parent_id":1108564303,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"8.51139,11.84927,8.55139,11.88927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777127624851: \"341a8caa-4b54-4487-b563-ca118a2d5f75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2322483
+        "gn:id":2322483,
+        "ovtr:id":"341a8caa-4b54-4487-b563-ca118a2d5f75"
     },
     "wof:country":"NG",
     "wof:geomhash":"3d7aeee39fd39ce71cb1ddd44f232cae",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225791717,
-    "wof:lastmodified":1566656776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamburawa",
     "wof:parent_id":1108563911,
     "wof:placetype":"locality",

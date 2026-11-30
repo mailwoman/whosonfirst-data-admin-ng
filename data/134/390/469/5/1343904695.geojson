@@ -28,6 +28,12 @@
     "lbl:bbox":"8.93383,12.02552,8.97383,12.06552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386844874438: \"5f33431e-4097-455f-b80d-09d591e3d122\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2317814
+        "gn:id":2317814,
+        "ovtr:id":"5f33431e-4097-455f-b80d-09d591e3d122"
     },
     "wof:country":"NG",
     "wof:geomhash":"bf4986931dd5870c4f802fa653bfc648",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343904695,
-    "wof:lastmodified":1566650290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zangon Gulya",
     "wof:parent_id":1108563379,
     "wof:placetype":"locality",

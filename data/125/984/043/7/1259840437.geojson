@@ -28,6 +28,12 @@
     "lbl:bbox":"8.73584,12.14779,8.77584,12.18779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340349190339: \"d0c38037-e43c-4a19-ad7b-f8db0502a951\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6974865
+        "gn:id":6974865,
+        "ovtr:id":"d0c38037-e43c-4a19-ad7b-f8db0502a951"
     },
     "wof:country":"NG",
     "wof:geomhash":"df2a8f985bd0fa7ccfcc2383c3f37b4b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259840437,
-    "wof:lastmodified":1566655588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaranchi",
     "wof:parent_id":1108563379,
     "wof:placetype":"locality",

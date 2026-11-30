@@ -28,6 +28,12 @@
     "lbl:bbox":"9.8498,11.56181,9.8898,11.60181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485229338661: \"61f1620a-f8c5-47e7-8848-b9612e3b7849\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2349973
+        "gn:id":2349973,
+        "ovtr:id":"61f1620a-f8c5-47e7-8848-b9612e3b7849"
     },
     "wof:country":"NG",
     "wof:geomhash":"ff69c81bfc2c155b60789a32428f31ef",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293916409,
-    "wof:lastmodified":1566650874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anafari",
     "wof:parent_id":1108564359,
     "wof:placetype":"locality",

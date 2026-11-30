@@ -28,6 +28,12 @@
     "lbl:bbox":"8.61783,12.14649,8.65783,12.18649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091696376047: \"cbed0763-ea36-43d5-ab07-fe8e82ad3537\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2592385
+        "gn:id":2592385,
+        "ovtr:id":"cbed0763-ea36-43d5-ab07-fe8e82ad3537"
     },
     "wof:country":"NG",
     "wof:geomhash":"8cd5cfd1600f55e0900ab06052ee2328",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260040811,
-    "wof:lastmodified":1566653381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gidan Gabbas",
     "wof:parent_id":1108563977,
     "wof:placetype":"locality",

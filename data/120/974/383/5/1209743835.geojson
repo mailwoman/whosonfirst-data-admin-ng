@@ -27,6 +27,12 @@
     "lbl:bbox":"6.96673,4.85591,7.00673,4.89591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396028372787: \"3a8b7cea-852a-4217-91ef-23b886362389\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2591111
+        "gn:id":2591111,
+        "ovtr:id":"3a8b7cea-852a-4217-91ef-23b886362389"
     },
     "wof:country":"NG",
     "wof:geomhash":"4a7bfe4c14d2bd44f906037cfaac80be",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209743835,
-    "wof:lastmodified":1566652801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumu-Aholu",
     "wof:parent_id":1108564071,
     "wof:placetype":"locality",
